@@ -1,21 +1,24 @@
-# GenAI Extraction Project
+# GenAI Extraction Project 🚀
 
-## 🚀 Overview
-This project extracts and processes structured data using AI-based approaches.
+## 📌 Overview
+A backend system built using Spring Boot to extract and process structured data using AI-based concepts.
 
 ## 🛠️ Tech Stack
 - Java
 - Spring Boot
 - REST APIs
-- AI / NLP Concepts
+- Maven
 
-## 📌 Features
-- Data extraction
-- API-based processing
-- Backend service integration
+## ✨ Features
+- Data extraction via APIs
+- Structured processing logic
+- Scalable backend design
 
-## ▶️ Run Project
+## ▶️ Run Locally
 ./mvnw spring-boot:run
 
-## 🔗 Author
+## 🔗 API Testing
+Use Postman or Swagger (if enabled)
+
+## 👨‍💻 Author
 Raviteja
